@@ -42,3 +42,8 @@ article {
   padding: 0.5rem 1.25rem 1.5rem;
   margin-block: 1rem;
 }
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  padding: 0.5rem 1.25rem 1.5rem;
+  margin-block: 1rem;
+}
