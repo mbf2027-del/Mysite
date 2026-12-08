@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>سياسة الخصوصية · كاميرا العمل | Privacy Policy · Work Camera</title>
+  <link rel="stylesheet" href="legal.css">
+</head>
+<body>
+<header>
+  <nav>
+    <a href="privacy.html">سياسة الخصوصية</a>
+    <a href="terms.html">شروط الاستخدام</a>
+    <a href="delete-account.html">حذف الحساب</a>
+    <a href="#en" lang="en">English</a>
+  </nav>
+</header>
+
+<main>
+<article id="ar">
+  <h1>سياسة الخصوصية · كاميرا العمل</h1>
+  <p>كاميرا العمل تحفظ صور مواقع العمل داخل مشاريعها. هذه باختصار البيانات التي نتعامل معها.</p>
+
+  <h2>صورك</h2>
+  <p>نحفظ الصور التي تلتقطها داخل التطبيق مع وقتها واسم من التقطها. ما يظهر في الختم يصبح جزءاً من الصورة. لا يقرأ التطبيق صور هاتفك، ولا يحفظ فيه صورة إلا إذا طُلب ذلك.</p>
+
+  <h2>الموقع</h2>
+  <p>نأخذه لحظة التصوير فقط إذا كان الختم يستخدمه وسمحت بذلك، ولا نتتبعك في الخلفية.</p>
+
+  <h2>حسابك وعملك</h2>
+  <p>اسمك وبريدك الإلكتروني، وبيانات الشركة والمشاريع والفريق، وحالة الاشتراك إن وُجد. لا تصلنا بيانات بطاقتك.</p>
+
+  <h2>من يرى الصور</h2>
+  <p>من لديه وصول إلى المشروع، بحسب دوره. لا نعرض إعلانات، ولا نبيع بياناتك.</p>
+
+  <h2>الحذف</h2>
+  <p>تبقى الصور لدى الشركة حتى يحذفها مالك المشروع أو تُحذف الشركة. ولحذف حسابك راجع <a href="delete-account.html">صفحة حذف الحساب</a>.</p>
+
+  <h2>الدعم الفني</h2>
+  <p>لأي سؤال أو طلب يخص بياناتك: <a href="mailto:info@companymbf.org">info@companymbf.org</a></p>
+</article>
+
+<article id="en" lang="en" dir="ltr">
+  <h1>Privacy Policy · Work Camera</h1>
+  <p>Work Camera files work-site photos in their projects. In short, this is the data it handles.</p>
+
+  <h2>Your photos</h2>
+  <p>We keep the photos you take in the app with their time and who took them. What the stamp shows becomes part of the photo. The app does not read your phone’s photos, and saves one there only when asked.</p>
+
+  <h2>Location</h2>
+  <p>Read only at the moment of capture, when the stamp uses it and you allow it. We do not track you in the background.</p>
+
+  <h2>Your account and work</h2>
+  <p>Your name and email, company, project and team details, and subscription status if you have one. We never receive your card details.</p>
+
+  <h2>Who sees the photos</h2>
+  <p>People with access to the project, according to their role. We show no ads and do not sell your data.</p>
+
+  <h2>Deletion</h2>
+  <p>Photos stay with the company until a project owner deletes them or the company is deleted. To delete your account see the <a href="delete-account.html#en">account deletion page</a>.</p>
+
+  <h2>Technical support</h2>
+  <p>For any question or request about your data: <a href="mailto:info@companymbf.org">info@companymbf.org</a></p>
+</article>
+</main>
+</body>
+</html>
